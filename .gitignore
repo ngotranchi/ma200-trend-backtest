@@ -1,0 +1,8 @@
+# Generated reports and fetched price snapshots
+reports/
+
+# Python local environment and test cache
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
